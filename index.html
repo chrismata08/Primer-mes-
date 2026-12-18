@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8e9e7">
+  <title>Un mes contigo ♡</title>
+  <style>
+    :root{
+      --cream:#fffaf4; --pink:#f7dfe4; --rose:#c77f91; --peach:#f8e4d4;
+      --lav:#e9e4f5; --sage:#e5eddf; --ink:#5d4b4b; --muted:#927d7d;
+      --shadow:0 14px 38px rgba(117,83,87,.12);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.65}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.23;z-index:-1;background-image:radial-gradient(#d7b9b4 .7px,transparent .7px);background-size:13px 13px}
+    a{color:inherit}
+    .wrap{width:min(1060px,92%);margin:auto}
+    .hero{min-height:94vh;display:grid;place-items:center;padding:52px 0;text-align:center;position:relative;overflow:hidden}
+    .hero-card{width:min(760px,100%);padding:clamp(28px,6vw,68px) 22px;background:rgba(255,255,255,.72);border:1px solid #f0dadd;border-radius:28px;box-shadow:var(--shadow);position:relative}
+    .eyebrow{font:600 11px/1.4 Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:var(--rose)}
+    h1{font-size:clamp(42px,8vw,76px);line-height:1.05;font-weight:400;margin:16px 0;color:#9e6474}
+    .subtitle{font-size:clamp(17px,3vw,21px);max-width:540px;margin:0 auto 24px;color:#806b6b}
+    .hero-art{font-size:clamp(40px,8vw,70px);margin:18px 0 8px;letter-spacing:8px}
+    .date-pill{display:inline-block;background:var(--peach);padding:8px 17px;border-radius:30px;font:12px Arial,sans-serif;letter-spacing:1px}
+    .btn{border:0;border-radius:30px;background:#b87587;color:white;padding:13px 22px;font:600 13px Arial,sans-serif;letter-spacing:.5px;cursor:pointer;box-shadow:0 7px 18px #c88d9b44;transition:.2s}
+    .btn:hover{transform:translateY(-2px);background:#a96578}
+    .tiny{font-size:12px;color:var(--muted)}
+    .floating{position:absolute;font-size:25px;opacity:.7;animation:float 5s ease-in-out infinite}
+    .f1{top:12%;left:9%}.f2{right:9%;top:22%;animation-delay:1s}.f3{bottom:12%;left:15%;animation-delay:2s}.f4{right:13%;bottom:13%;animation-delay:1.5s}
+    @keyframes float{50%{transform:translateY(-13px) rotate(8deg)}}
+    section{padding:76px 0}
+    .section-head{text-align:center;margin-bottom:34px}
+    .section-head .eyebrow{margin-bottom:8px}
+    h2{font-weight:400;font-size:clamp(30px,5vw,44px);line-height:1.2;margin:0;color:#9e6474}
+    .intro{max-width:620px;margin:12px auto 0;color:var(--muted)}
+    .story{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+    .note{background:#fff;border-radius:8px;padding:30px;box-shadow:var(--shadow);transform:rotate(-1deg);border:1px solid #f3e6e2}
+    .note h3{font-weight:400;color:#a56d7b;font-size:27px;margin:0 0 10px}
+    .note p{margin:0}
+    .doodle{background:var(--sage);border-radius:48% 52% 44% 56%;min-height:260px;display:grid;place-items:center;font-size:90px;transform:rotate(3deg)}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:start}
+    .polaroid{background:#fff;padding:12px 12px 42px;box-shadow:var(--shadow);transform:rotate(var(--tilt));transition:.25s}
+    .polaroid:hover{transform:rotate(0) translateY(-6px)}
+    .photo{aspect-ratio:1/1;background:linear-gradient(135deg,#f7dfe4,#e9e4f5);display:grid;place-items:center;overflow:hidden;color:#9b7780;text-align:center;font:13px Arial,sans-serif;padding:12px}
+    .photo img{width:100%;height:100%;object-fit:cover;display:block}
+    .caption{text-align:center;font-size:15px;margin-top:12px;color:#806b6b}
+    .reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .reason{background:var(--lav);border-radius:18px;padding:22px;text-align:center;min-height:145px;display:flex;flex-direction:column;justify-content:center}
+    .reason:nth-child(2n){background:var(--pink)}.reason:nth-child(3n){background:var(--sage)}
+    .reason button{background:none;border:0;color:#9e6474;font:inherit;cursor:pointer;font-size:17px}
+    .reason p{display:none;margin:10px 0 0;font-size:14px}
+    .reason.open p{display:block}
+    .letter-wrap{max-width:720px;margin:auto;background:#fff;border:1px solid #f0dadd;border-radius:18px;padding:clamp(22px,5vw,46px);box-shadow:var(--shadow);position:relative}
+    .letter-wrap:before{content:"♡";position:absolute;right:22px;top:8px;color:#e2a8b5;font-size:30px}
+    .letter{white-space:pre-line}
+    .future{background:linear-gradient(135deg,#f7e5e6,#f4e9d9);border-radius:26px;padding:35px;text-align:center}
+    .music-box{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin-top:22px}
+    footer{text-align:center;padding:45px 15px 55px;color:#9b8585;font-size:13px}
+    .heart{position:fixed;pointer-events:none;z-index:5;animation:pop 1.5s ease-out forwards;font-size:20px}
+    @keyframes pop{0%{opacity:0;transform:translateY(0) scale(.5)}20%{opacity:1}100%{opacity:0;transform:translateY(-100px) scale(1.4)}}
+    @media(max-width:700px){.story{grid-template-columns:1fr}.doodle{min-height:190px}.gallery{grid-template-columns:repeat(2,1fr);gap:14px}.reasons{grid-template-columns:1fr 1fr}section{padding:58px 0}}
+    @media(max-width:430px){.gallery{grid-template-columns:1fr 1fr}.polaroid{padding:8px 8px 30px}.caption{font-size:13px}.reasons{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+  <header class="hero" id="inicio">
+    <span class="floating f1">♡</span><span class="floating f2">✿</span>
+    <span class="floating f3">✧</span><span class="floating f4">🧡</span>
+    <div class="hero-card">
+      <div class="eyebrow">Un pequeño regalo para alguien muy especial</div>
+      <div class="hero-art">🧡 ✿ ♡</div>
+      <h1>Un mes<br>contigo</h1>
+      <p class="subtitle">No sabía que un mes podía guardar tantos recuerdos bonitos 🧡</p>
+      <div class="date-pill">NUESTRA HISTORIA APENAS COMIENZA</div>
+      <p style="margin:26px 0 20px"><button class="btn" onclick="document.querySelector('#historia').scrollIntoView({behavior:'smooth'})">Entra a nuestro pequeño mundo ↓</button></p>
+      <div class="tiny">Hecho con cariño, para ti.</div>
+    </div>
+  </header>
+
+  <main>
+    <section id="historia">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Capítulo 01</div><h2>Cómo empezó todo</h2><p class="intro">A veces las cosas más bonitas empiezan sin que uno se dé cuenta.</p></div>
+        <div class="story">
+          <div class="note">
+            <h3>Mi niña hermosa 🧡</h3>
+            <p>Quizás un mes parezca poquito tiempo, pero para mí ha sido suficiente para guardar momentos que me hacen sonreír. Me gusta lo que estamos construyendo, cada conversación, cada risa y cada instante a tu lado. Gracias por llegar a mi vida y hacerla un poquito más bonita.</p>
+            <p style="margin-top:15px;color:#b87587">Con mucho cariño, para ti. ♡</p>
+          </div>
+          <div class="doodle" aria-label="Ilustración decorativa">🌷🧸</div>
+        </div>
+      </div>
+    </section>
+
+    <section style="background:#fbf1ed" id="recuerdos">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Capítulo 02</div><h2>Nuestros recuerdos</h2><p class="intro">Pequeños instantes que quiero conservar cerquita. Reemplaza estas imágenes por sus fotos favoritas.</p></div>
+        <div class="gallery">
+          <div class="polaroid" style="--tilt:-3deg"><div class="photo"><img src="fotos/foto1.jpg" alt="Nuestro recuerdo 1" onerror="this.style.display='none';this.parentElement.innerHTML='📷<br>Agrega aquí foto1.jpg'"></div><div class="caption">Ese día tan bonito ♡</div></div>
+          <div class="polaroid" style="--tilt:2deg"><div class="photo"><img src="fotos/foto2.jpg" alt="Nuestro recuerdo 2" onerror="this.style.display='none';this.parentElement.innerHTML='🌸<br>Agrega aquí foto2.jpg'"></div><div class="caption">Una sonrisa que adoro</div></div>
+          <div class="polaroid" style="--tilt:-2deg"><div class="photo"><img src="fotos/foto3.jpg" alt="Nuestro recuerdo 3" onerror="this.style.display='none';this.parentElement.innerHTML='🧡<br>Agrega aquí foto3.jpg'"></div><div class="caption">Un momento para guardar</div></div>
+          <div class="polaroid" style="--tilt:2deg"><div class="photo"><img src="fotos/foto4.jpg" alt="Nuestro recuerdo 4" onerror="this.style.display='none';this.parentElement.innerHTML='✨<br>Agrega aquí foto4.jpg'"></div><div class="caption">Contigo todo es más lindo</div></div>
+          <div class="polaroid" style="--tilt:-1deg"><div class="photo"><img src="fotos/foto5.jpg" alt="Nuestro recuerdo 5" onerror="this.style.display='none';this.parentElement.innerHTML='💌<br>Agrega aquí foto5.jpg'"></div><div class="caption">De mis favoritos</div></div>
+          <div class="polaroid" style="--tilt:3deg"><div class="photo"><img src="fotos/foto6.jpg" alt="Nuestro recuerdo 6" onerror="this.style.display='none';this.parentElement.innerHTML='🌷<br>Agrega aquí foto6.jpg'"></div><div class="caption">Y los que nos faltan...</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="razones">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Capítulo 03</div><h2>Pequeñas razones</h2><p class="intro">Toca cada tarjetita. Hay algo bonito escondido en cada una.</p></div>
+        <div class="reasons">
+          <div class="reason"><button onclick="toggleReason(this)">Tu sonrisa ♡</button><p>Porque tiene esa manera especial de alegrarme el día.</p></div>
+          <div class="reason"><button onclick="toggleReason(this)">Tu forma de ser ✿</button><p>Porque me encanta descubrir cada pequeño detalle de ti.</p></div>
+          <div class="reason"><button onclick="toggleReason(this)">Tus ocurrencias ✨</button><p>Porque contigo siempre aparece un motivo para reír.</p></div>
+          <div class="reason"><button onclick="toggleReason(this)">Tu compañía 🧡</button><p>Porque hasta los momentos sencillos se sienten especiales.</p></div>
+          <div class="reason"><button onclick="toggleReason(this)">Tus abrazos 🌷</button><p>Porque son de esos lugares en los que quisiera quedarme.</p></div>
+          <div class="reason"><button onclick="toggleReason(this)">Y muchas más...</button><p>Porque un solo mes no alcanza para escribir todo lo que me gusta de ti.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section style="background:#f8efed" id="carta">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Capítulo 04</div><h2>Unas palabras para ti</h2><p class="intro">Una cartita que puedes leer cada vez que quieras.</p></div>
+        <div class="letter-wrap">
+          <div class="letter">Mi niña hermosa 🧡,
+
+            Feliz primer mes, preciosa.
+
+            Quiero que sepas que valoro muchísimo este tiempo contigo. Me hacen feliz las conversaciones, las risas, los detalles y todas esas pequeñas cosas que poco a poco se han vuelto recuerdos especiales.
+
+            No sé qué nos tenga preparado el futuro, pero sí sé que quiero seguir conociéndote, cuidando lo bonito que estamos construyendo y creando muchísimos momentos más a tu lado.
+
+            Gracias por este primer mes. Ojalá sea el primero de muchos capítulos llenos de cariño, complicidad y sonrisas.
+
+            Con mucho cariño,
+            [ESCRIBE AQUÍ TU NOMBRE] ♡</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="futuro">
+      <div class="wrap">
+        <div class="future">
+          <div class="eyebrow">Capítulo 05</div>
+          <h2>Esto apenas comienza...</h2>
+          <p class="intro">Quiero más paseos, más fotos espontáneas, más abrazos, más conversaciones sin mirar la hora y muchísimos recuerdos contigo.</p>
+          <div style="font-size:38px;margin:18px">🌷 🧡 🌙</div>
+          <p><strong>Feliz primer mes, mi niña hermosa.</strong></p>
+          <p class="tiny">Y si pudiera volver al comienzo, volvería a elegir conocerte. ♡</p>
+        </div>
+        <div class="music-box">
+          <button class="btn" id="musicButton" onclick="toggleMusic()">▶ Reproducir nuestra canción</button>
+          <span class="tiny">Agrega tu archivo de música en la carpeta musica.</span>
+          <audio id="song" src="musica/nuestra-cancion.mp3" preload="none"></audio>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    Hecho especialmente para <strong>mi niña hermosa 🧡</strong><br>
+    <span>Un mes de muchos recuerdos y una historia por seguir escribiendo.</span>
+  </footer>
+  <script>
+    function toggleReason(button){button.parentElement.classList.toggle('open')}
+    const song=document.getElementById('song');
+    const musicButton=document.getElementById('musicButton');
+    function toggleMusic(){
+      if(song.paused){song.play().then(()=>musicButton.textContent='Ⅱ Pausar nuestra canción').catch(()=>alert('Primero agrega tu canción como musica/nuestra-cancion.mp3'))}
+      else{song.pause();musicButton.textContent='▶ Reproducir nuestra canción'}
+    }
+    song.addEventListener('ended',()=>musicButton.textContent='▶ Reproducir nuestra canción');
+    document.addEventListener('click',e=>{
+      if(Math.random()>.45)return;
+      const heart=document.createElement('span');heart.className='heart';heart.textContent=['♡','🧡','✿','✨'][Math.floor(Math.random()*4)];
+      heart.style.left=e.clientX+'px';heart.style.top=e.clientY+'px';document.body.appendChild(heart);setTimeout(()=>heart.remove(),1600);
+    });
+  </script>
+</body>
+</html>

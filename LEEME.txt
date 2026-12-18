@@ -1,0 +1,38 @@
+PÁGINA WEB: NUESTRO PRIMER MES 🧡
+
+CONTENIDO
+- index.html: página completa, adaptable a celular.
+- fotos/: coloca aquí tus fotografías.
+- musica/: coloca aquí la canción.
+
+PERSONALIZACIÓN RÁPIDA
+1. Abre index.html con un editor de texto.
+2. Busca [ESCRIBE AQUÍ TU NOMBRE] y reemplázalo.
+3. Cambia los textos de la carta, recuerdos y razones por detalles reales de ustedes.
+4. Coloca hasta seis fotos dentro de la carpeta fotos con estos nombres exactos:
+   foto1.jpg, foto2.jpg, foto3.jpg, foto4.jpg, foto5.jpg, foto6.jpg
+   Si tus fotos son PNG, cambia .jpg en el HTML por .png.
+5. Coloca una canción MP3 en musica y llámala nuestra-cancion.mp3.
+   Usa una canción que tengas derecho a compartir. En móviles, la música debe iniciarse
+   después de que la persona toque el botón; por eso no se reproduce automáticamente.
+
+PUBLICAR GRATIS CON GITHUB PAGES
+1. Crea una cuenta en https://github.com/
+2. En GitHub, pulsa New repository.
+3. Ponle un nombre, por ejemplo: primer-mes.
+4. Selecciona Public y crea el repositorio.
+5. En el repositorio, pulsa Add file > Upload files.
+6. Sube index.html y las carpetas fotos y musica con su contenido.
+   Consejo: también puedes arrastrar los archivos y carpetas desde tu computadora.
+7. Pulsa Commit changes.
+8. Abre Settings > Pages.
+9. En Build and deployment, selecciona Deploy from a branch.
+10. Elige la rama main y la carpeta /(root), y pulsa Save.
+11. Espera unos minutos. En Settings > Pages aparecerá el enlace de tu web,
+    normalmente https://TU-USUARIO.github.io/primer-mes/
+
+IMPORTANTE
+- GitHub Pages publica el contenido de forma pública. No subas datos privados.
+- Para evitar problemas de tamaño, comprime las fotos antes de subirlas.
+- El enlace puede tardar unos minutos en activarse.
+- Puedes actualizar la página subiendo de nuevo los archivos y haciendo Commit changes.
